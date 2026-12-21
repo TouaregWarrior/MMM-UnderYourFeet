@@ -1,0 +1,23 @@
+{
+  "name": "mmm-underyourfeet",
+  "version": "1.0.0",
+  "description": "Location-aware British geology for MagicMirror²",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "geology",
+    "bedrock",
+    "bgs",
+    "science"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-UnderYourFeet.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

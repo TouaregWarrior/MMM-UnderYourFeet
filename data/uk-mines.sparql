@@ -1,0 +1,6 @@
+SELECT DISTINCT ?item ?itemLabel ?location ?typeLabel ?established ?ended WHERE {
+ ?type wdt:P279* wd:Q820477 .
+ ?item wdt:P31 ?type ; wdt:P17 wd:Q145 ; wdt:P625 ?location .
+ OPTIONAL { ?item wdt:P571 ?established. } OPTIONAL { ?item wdt:P576 ?ended. }
+ SERVICE wikibase:label {bd:serviceParam wikibase:language "en".}
+}

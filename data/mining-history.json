@@ -1,0 +1,64 @@
+{
+  "Q6771017": {
+    "sinking": "1916",
+    "closed": "1996",
+    "fact": "Coal production resumed in 1994 following the pit's initial closure in 1992.",
+    "sources": [
+      "https://nmrs.org.uk/assets/mines/coal/yorkshire/doncaster/markham.html",
+      "https://en.wikipedia.org/wiki/Markham_Main_Colliery"
+    ]
+  },
+  "Q56277072": {
+    "sinking": "1905",
+    "closed": "1993",
+    "fact": "A 1967 National Coal Board leaflet recorded 1,770 workers at the pit.",
+    "sources": [
+      "https://www.dmm.org.uk/colliery/b208.htm",
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/"
+    ]
+  },
+  "Q8055724": {
+    "sinking": "1909",
+    "opened": "1913",
+    "closed": "1985",
+    "fact": "The original shafts reached the Barnsley coal seam at 829 metres in 1911.",
+    "sources": [
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/yorkshire/",
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/"
+    ]
+  },
+  "Q4973158": {
+    "sinking": "1905",
+    "closed": "1990",
+    "fact": "From 1970, an underground connection allowed coal from Bullcroft to be brought up here.",
+    "sources": [
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/brodsworth/"
+    ]
+  },
+  "Q30622004": {
+    "sinking": "1889",
+    "closed": "1986",
+    "fact": "Coal could be loaded onto boats on the River Don for transport towards the Humber.",
+    "sources": [
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/cadeby/",
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/"
+    ]
+  },
+  "Q4996701": {
+    "sinking": "1909",
+    "merged": "1970",
+    "fact": "After the merger, its coal was brought to the surface at Brodsworth.",
+    "sources": [
+      "https://nmrs.org.uk/assets/mines/coal/yorkshire/doncaster/bullcroft.html",
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/brodsworth/"
+    ]
+  },
+  "Q4861461": {
+    "sinking": "1911",
+    "closed": "1989",
+    "fact": "The pit was developed as shafts 5 and 6 of the Manvers mining complex.",
+    "sources": [
+      "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/yorkshire-coalfield/doncaster/barnburgh/"
+    ]
+  }
+}
