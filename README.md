@@ -51,8 +51,8 @@ Restart MagicMirror (`pm2 restart MagicMirror` if applicable).
   module: "MMM-UnderYourFeet",
   position: "top_right",
   config: {
-    latitude: 53.5228,
-    longitude: -1.1285,
+    latitude: 53.524959,
+    longitude: -1.132399,
     locationName: "Doncaster",
     showGeology: true,
     showDeepHistory: true,
