@@ -8,7 +8,8 @@ function enrich(record){
     r.type='Coal mine';
   }
   if(Object.hasOwn(history,r.ref)){
-    const {sources,...facts}=history[r.ref];
+    const facts={...history[r.ref]};
+    delete facts.sources;
     Object.assign(r,facts);
   }
   return r;

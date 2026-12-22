@@ -31,7 +31,7 @@ function search(records,o,updated,limited=false){
 function createMiningStore({cacheDir=path.join(process.env.XDG_CACHE_HOME||path.join(os.homedir(),'.cache'),'MMM-UnderYourFeet'),clock=Date.now,fetchLive=lookupWikidata,bundled=snapshot}={}){
   const file=path.join(cacheDir,'mining-v1.json'),baseTime=Date.parse(bundled.retrieved);
   let state={schema:1,blockedUntil:0,entries:{}},busy=false;
-  try{const saved=JSON.parse(fs.readFileSync(file,'utf8'));if(saved.schema===1&&saved.entries&&typeof saved.entries==='object')state=saved;}catch{}
+  try{const saved=JSON.parse(fs.readFileSync(file,'utf8'));if(saved.schema===1&&saved.entries&&typeof saved.entries==='object')state=saved;}catch{ /* Missing or invalid cache: retain the initial state and use bundled records. */ }
   function save(){try{fs.mkdirSync(cacheDir,{recursive:true,mode:0o700});const tmp=file+'.'+process.pid+'.tmp';fs.writeFileSync(tmp,JSON.stringify(state),{mode:0o600});fs.renameSync(tmp,file);}catch(e){console.warn('[MMM-UnderYourFeet] Mining cache could not be saved:',e.code||e.message);}}
   function context(p){
     const o=options(p.latitude,p.longitude,p.radius,p.max,p.sort);
